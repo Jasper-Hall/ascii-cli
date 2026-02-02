@@ -1,0 +1,30 @@
+{
+  "name": "ascii-cli",
+  "version": "1.0.0",
+  "description": "Interactive ASCII text art generator with font previews",
+  "type": "module",
+  "main": "Tools/Ascii.ts",
+  "bin": {
+    "ascii": "./Tools/Ascii.ts"
+  },
+  "scripts": {
+    "ascii": "bun run Tools/Ascii.ts"
+  },
+  "keywords": [
+    "ascii",
+    "art",
+    "figlet",
+    "cli",
+    "terminal",
+    "banner"
+  ],
+  "author": "Jasper Hall",
+  "license": "MIT",
+  "dependencies": {
+    "figlet": "^1.7.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.1.0",
+    "@types/figlet": "^1.5.8"
+  }
+}
